@@ -14,8 +14,7 @@ Right now, I am looking for junior backend developer roles, internships, or free
 
 * 🎓 **Education:** 300-Level Computer Engineering Student
 * 💼 **Current Focus:** Open to work! Ready for junior backend roles and internships.
-* 🌱 **Currently Learning:** TypeScript to write safer, better-structured backend code.
-* ⚡ **Fun Fact:** I prefer to let my results do the talking.
+* ⚡ **Fun Fact:** I let my results do the talking.
 
 ### 📬 Connect with Me
 
